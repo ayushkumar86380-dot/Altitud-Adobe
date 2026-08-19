@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Altitud Adobe · Villas en los Valles Calchaquíes · Cafayate, Salta</title>
+<meta name="description" content="Un refugio de barro y luz a 1.700 metros de altura. Villas artesanales de muros curvos, patios privados y un cielo tan limpio que se puede leer de memoria. Casino físico dentro del complejo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Karla:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+:root{
+  --adobe:#4A342A;
+  --adobe-d:#3A281F;
+  --adobe-dd:#2E2018;
+  --cocina:#3E2B23;
+  --night:#241A2E;
+  --sand:#D9B08C;
+  --gold:#E0A458;
+  --clay:#D8A48F;
+  --cream:#F4E4D2;
+  --cream-90:#EBD6C0;
+  --olive:#6B7A5E;
+}
+body{background:var(--adobe);color:var(--cream);font-family:Karla,system-ui,sans-serif;font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+ul,dl{list-style:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+section{scroll-margin-top:80px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:9999px}
+.font-display{font-family:'Rozha One',Georgia,serif;line-height:1.08;font-weight:400}
+.wrap{max-width:1500px;margin:0 auto;padding:0 24px}
+@media(min-width:768px){.wrap{padding:0 40px}}
+.shell{padding:96px 0}
+@media(min-width:768px){.shell{padding:144px 0}}
+
+.label{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:600}
+.label-with-line{display:flex;align-items:center;gap:12px}
+.label-with-line::before{content:"";width:32px;height:1px;background:currentColor;opacity:.7}
+.desert-shadow{text-shadow:.05em .06em .5em rgba(31,20,13,.55)}
+.arch-top{border-radius:999px 999px 2rem 2rem;overflow:hidden}
+.rounded-xl{border-radius:2rem;overflow:hidden}
+.heat img{transition:transform 1.2s cubic-bezier(.2,.8,.2,1),filter 1.2s ease}
+.heat:hover img{transform:scale(1.045);filter:saturate(1.12) contrast(1.06)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 1s ease-out,transform 1s ease-out}
+.reveal.is-visible{opacity:1;transform:none}
+
+/* Nav */
+header{position:fixed;top:0;left:0;right:0;z-index:40;backdrop-filter:blur(12px);background:rgba(74,52,42,.7);border-bottom:1px solid rgba(217,176,140,.2)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:'Rozha One',serif;font-size:clamp(1.25rem,2vw,1.5rem);color:var(--sand)}
+.nav-links{display:none;gap:32px}
+@media(min-width:768px){.nav-links{display:flex}}
+.nav-links a{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:rgba(217,176,140,.8);transition:.3s}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{display:inline-flex;align-items:center;border:1px solid var(--gold);color:var(--gold);padding:8px 16px;border-radius:9999px;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;transition:.3s}
+.nav-cta:hover{background:var(--gold);color:var(--adobe)}
+
+/* Hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(var(--adobe),rgba(74,52,42,.45),rgba(74,52,42,.35))}
+.hero-c{position:relative;z-index:10;width:100%;text-align:center;padding:128px 0 96px}
+.hero h1{font-family:'Rozha One',serif;font-size:clamp(3rem,13vw,7.2rem);line-height:.95;color:var(--cream);font-weight:400}
+.hero p.sub{margin:32px auto 0;max-width:672px;font-size:clamp(1.125rem,1.8vw,1.25rem);color:rgba(235,214,192,.9)}
+.hero-acts{margin-top:40px;display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.btn-sand{display:inline-flex;align-items:center;background:var(--sand);color:var(--adobe);padding:16px 28px;border-radius:9999px;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;transition:.3s}
+.btn-sand:hover{background:var(--gold)}
+.btn-outline-hero{display:inline-flex;align-items:center;border:1px solid rgba(217,176,140,.7);color:var(--cream);padding:16px 28px;border-radius:9999px;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;transition:.3s}
+.btn-outline-hero:hover{border-color:var(--gold);color:var(--gold)}
+
+/* Villas */
+.villas-g{display:grid;gap:48px;align-items:center}
+@media(min-width:1024px){.villas-g{grid-template-columns:5fr 7fr;gap:64px}}
+.villas h2{font-family:'Rozha One',serif;font-size:clamp(2.6rem,6vw,3.75rem);color:var(--cream);line-height:1.08;font-weight:400}
+.villas p.lead{margin-top:28px;font-size:1.125rem;color:rgba(235,214,192,.85)}
+.villas dl{margin-top:40px;display:grid;gap:28px}
+.villas dl div{border-top:1px solid rgba(217,176,140,.25);padding-top:20px}
+.villas dt{font-family:'Rozha One',serif;font-size:1.5rem;color:var(--clay);font-weight:400}
+.villas dd{margin-top:8px;color:rgba(235,214,192,.8)}
+.villas-imgs{display:grid;grid-template-columns:3fr 2fr;gap:20px}
+.villas-imgs .big{box-shadow:24px 28px 60px -24px rgba(20,12,8,.85)}
+.villas-imgs .small{align-self:end;border-radius:2rem;overflow:hidden;box-shadow:18px 22px 50px -22px rgba(20,12,8,.85)}
+.villas-imgs img{aspect-ratio:3/4}
+
+/* Cielo */
+.cielo{position:relative;background:var(--night);overflow:hidden;padding:96px 0}
+@media(min-width:768px){.cielo{padding:144px 0}}
+.cielo .glow{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 10%,rgba(88,74,130,.55),transparent 60%)}
+.stars{position:absolute;inset:0;opacity:.6}
+.stars span{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--cream);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+.cielo-g{position:relative;display:grid;gap:48px;align-items:center}
+@media(min-width:1024px){.cielo-g{grid-template-columns:1fr 1fr;gap:64px}.cielo-g .ph-col{order:1}.cielo-g .txt-col{order:2}}
+.cielo h2{font-family:'Rozha One',serif;font-size:clamp(2.6rem,6vw,3.75rem);color:var(--cream);font-weight:400}
+.cielo p{margin-top:28px;font-size:1.125rem;color:rgba(229,220,236,.85)}
+.cielo p+p{margin-top:20px;color:rgba(229,220,236,.7)}
+.cielo-features{margin-top:36px;display:flex;flex-wrap:wrap;gap:16px 40px}
+.cielo-features span{display:flex;align-items:center;gap:8px;color:var(--gold)}
+.cielo-features span.label{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.cielo-features svg{width:16px;height:16px;flex-shrink:0}
+.cielo .ph-col{box-shadow:-24px 28px 70px -24px rgba(10,6,18,.9)}
+
+/* Cabalgatas */
+.cabalgatas{position:relative}
+.cab-bg{position:relative;height:70vh;min-height:460px;overflow:hidden}
+.cab-bg img{position:absolute;inset:0}
+.cab-bg .ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(74,52,42,.85),rgba(74,52,42,.35),transparent)}
+.cab-c{position:relative;height:100%;display:flex;align-items:center}
+.cab-txt{max-width:576px}
+.cab-txt h2{font-family:'Rozha One',serif;font-size:clamp(2.6rem,6vw,3.75rem);color:var(--cream);line-height:1.08;font-weight:400}
+.cab-txt p{margin-top:28px;font-size:1.125rem;color:rgba(235,214,192,.9)}
+.cab-txt p+p{margin-top:20px;color:rgba(235,214,192,.75)}
+
+/* Spa */
+.spa{background:var(--sand);color:var(--adobe)}
+.spa-g{display:grid;gap:48px;align-items:center}
+@media(min-width:1024px){.spa-g{grid-template-columns:5fr 7fr;gap:64px}}
+.spa h2{font-family:'Rozha One',serif;font-size:clamp(2.6rem,6vw,3.75rem);font-weight:400}
+.spa p.lead{margin-top:28px;font-size:1.125rem;color:rgba(74,52,42,.85)}
+.spa-rituals{margin-top:40px}
+.spa-rituals li{padding:20px 0;border-top:1px solid rgba(74,52,42,.2)}
+.spa-rituals h3{font-family:'Rozha One',serif;font-size:1.5rem;font-weight:400}
+.spa-rituals p{margin-top:6px;color:rgba(74,52,42,.8)}
+.spa .ph{box-shadow:24px 28px 60px -24px rgba(74,52,42,.6)}
+
+/* Cocina */
+.cocina{background:var(--cocina)}
+.cocina-head{max-width:768px}
+.cocina h2{font-family:'Rozha One',serif;font-size:clamp(2.6rem,6vw,3.75rem);color:var(--cream);font-weight:400}
+.cocina-head p{margin-top:28px;font-size:1.125rem;color:rgba(235,214,192,.85)}
+.cocina-grid{margin-top:64px;display:grid;gap:32px}
+@media(min-width:768px){.cocina-grid{grid-template-columns:repeat(3,1fr)}}
+.plato .ph{box-shadow:16px 22px 50px -20px rgba(20,12,8,.9)}
+.plato img{aspect-ratio:1}
+.plato h3{margin-top:24px;font-family:'Rozha One',serif;font-size:1.875rem;color:var(--clay);font-weight:400}
+.plato p{margin-top:8px;color:rgba(235,214,192,.8)}
+.cocina-foot{margin-top:56px;max-width:672px;color:rgba(235,214,192,.65)}
+
+/* Casino */
+.casino{padding:96px 0}
+@media(min-width:768px){.casino{padding:128px 0}}
+.casino-frame{position:relative;border-radius:3rem;border:1px solid rgba(224,164,88,.5);background:#40291F;padding:32px;box-shadow:0 40px 90px -40px rgba(15,9,6,.9)}
+@media(min-width:768px){.casino-frame{padding:56px}}
+.casino-frame::before{content:"";position:absolute;left:32px;right:32px;top:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.casino-g{display:grid;gap:48px;align-items:start}
+@media(min-width:1024px){.casino-g{grid-template-columns:5fr 7fr}}
+.casino h2{font-family:'Rozha One',serif;font-size:clamp(2.6rem,6vw,3.75rem);color:var(--cream);font-weight:400}
+.casino p{margin-top:28px;font-size:1.125rem;color:rgba(235,214,192,.9)}
+.casino p+p{margin-top:20px;color:rgba(235,214,192,.75)}
+.casino-acts{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.casino-badge{display:inline-flex;align-items:center;border:1px solid var(--gold);color:var(--gold);padding:10px 20px;border-radius:9999px;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.casino-link{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--clay);text-decoration:underline;text-underline-offset:4px;transition:.3s}
+.casino-link:hover{color:var(--gold)}
+.casino-note{margin-top:24px;font-size:.875rem;color:rgba(235,214,192,.6)}
+.casino-imgs{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.casino-imgs .ph{border:1px solid rgba(224,164,88,.25);border-radius:2rem;overflow:hidden}
+.casino-imgs .ph:nth-child(2){margin-top:40px}
+@media(max-width:639px){.casino-imgs{grid-template-columns:1fr}.casino-imgs .ph:nth-child(2){margin-top:0}}
+.casino-imgs img{aspect-ratio:4/3}
+
+/* Reservar */
+.reservar{background:var(--sand);color:var(--adobe);padding:112px 0}
+@media(min-width:768px){.reservar{padding:144px 0}}
+.reservar-in{text-align:center}
+.reservar h2{font-family:'Rozha One',serif;font-size:clamp(2.6rem,8vw,4.5rem);font-weight:400}
+.reservar p{margin:28px auto 0;max-width:672px;font-size:1.125rem;color:rgba(74,52,42,.85)}
+.btn-dark{display:inline-block;margin-top:40px;background:var(--adobe);color:var(--gold);padding:16px 36px;border-radius:9999px;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;transition:.3s}
+.btn-dark:hover{background:var(--adobe-d)}
+.reservar-contacts{margin-top:56px;display:flex;flex-wrap:wrap;justify-content:center;gap:16px 48px;color:rgba(74,52,42,.85)}
+.reservar-contacts span,.reservar-contacts a{display:flex;align-items:center;gap:8px;transition:.3s}
+.reservar-contacts a:hover{color:var(--olive)}
+.reservar-contacts svg{width:16px;height:16px}
+
+/* Politicas */
+.politicas{background:var(--adobe-d);border-top:1px solid rgba(217,176,140,.2);padding:96px 0}
+@media(min-width:768px){.politicas{padding:128px 0}}
+.politicas h2{font-family:'Rozha One',serif;font-size:clamp(2.2rem,5vw,3rem);color:var(--cream);font-weight:400}
+.pol-grid{margin-top:56px;display:grid;gap:48px 64px}
+@media(min-width:768px){.pol-grid{grid-template-columns:1fr 1fr}}
+.pol-article h3{font-family:'Rozha One',serif;font-size:clamp(1.5rem,3vw,1.875rem);color:var(--clay);font-weight:400}
+.pol-article h3 .n{color:var(--gold);margin-right:12px}
+.pol-article .body{margin-top:16px;display:grid;gap:16px;color:rgba(235,214,192,.8)}
+
+/* Footer */
+footer{background:var(--adobe-dd);padding:80px 0}
+@media(min-width:768px){footer{padding-bottom:80px}}
+.f-grid{display:grid;gap:48px}
+@media(min-width:768px){.f-grid{grid-template-columns:5fr 3fr 4fr}}
+.f-brand{font-family:'Rozha One',serif;font-size:1.875rem;color:var(--sand);font-weight:400}
+.f-brand+p{margin-top:16px;max-width:384px;color:rgba(235,214,192,.7)}
+.f-cta{display:inline-block;margin-top:32px;background:var(--gold);color:var(--adobe);padding:14px 28px;border-radius:9999px;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;transition:.3s}
+.f-cta:hover{background:var(--clay)}
+.f-plus{margin-top:32px;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+.f-col h4{margin-bottom:20px;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--olive)}
+.f-col ul{display:grid;gap:12px}
+.f-col a{color:rgba(235,214,192,.8);transition:.3s}
+.f-col a:hover{color:var(--gold)}
+.f-bottom{margin-top:64px;padding-top:32px;border-top:1px solid rgba(217,176,140,.15);display:flex;flex-direction:column;gap:12px;font-size:.875rem;color:rgba(235,214,192,.55)}
+@media(min-width:640px){.f-bottom{flex-direction:row;justify-content:space-between}}
+
+/* Floating CTA */
+.floating{position:fixed;bottom:24px;right:24px;z-index:40;display:flex;align-items:center;gap:12px;background:var(--gold);color:var(--adobe);padding:12px 12px 12px 20px;border-radius:9999px;box-shadow:0 18px 40px -12px rgba(31,20,13,.8);transition:.3s}
+.floating:hover{background:var(--clay)}
+.floating .ic{width:32px;height:32px;border-radius:50%;background:var(--adobe);color:var(--gold);display:grid;place-items:center;transition:transform .3s}
+.floating:hover .ic{transform:rotate(45deg)}
+.floating svg{width:16px;height:16px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-in">
+    <a href="#top" class="logo">Altitud Adobe</a>
+    <nav class="nav-links">
+      <a href="#villas">Villas</a>
+      <a href="#cielo">Cielo</a>
+      <a href="#cabalgatas">Cabalgatas</a>
+      <a href="#spa">Spa</a>
+      <a href="#cocina">Cocina</a>
+      <a href="#casino">Casino</a>
+    </nav>
+    <a href="#reservar" class="nav-cta">Reserve su villa</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img src="https://media.base44.com/images/public/6a85f6ae05e4db6b545db60b/89f23d86d_generated_1f5daa6d.png" alt="Torres de adobe frente a las montañas rojas de los Valles Calchaquíes con cardones gigantes">
+  <div class="ov"></div>
+  <div class="wrap hero-c">
+    <p class="label" style="color:var(--gold);margin-bottom:24px">Cafayate · Valles Calchaquíes · Salta</p>
+    <h1 class="desert-shadow">EL SILENCIO<br>TIENE NOMBRE</h1>
+    <p class="sub">Un refugio de barro y luz a 1.700 metros de altura. Villas artesanales de muros curvos, patios privados y un cielo tan limpio que se puede leer de memoria.</p>
+    <div class="hero-acts">
+      <a href="#villas" class="btn-sand">Descubrir las villas</a>
+      <a href="#casino" class="btn-outline-hero">Nuestro Casino</a>
+    </div>
+  </div>
+</section>
+
+<section class="villas shell" id="villas">
+  <div class="wrap">
+    <div class="villas-g">
+      <div class="reveal">
+        <p class="label label-with-line" style="color:var(--gold);margin-bottom:20px">Refugios de barro</p>
+        <h2>Villas con<br>Patio Privado</h2>
+        <p class="lead">Cada villa nace del mismo suelo que la sostiene. Arcos redondeados, hornacinas talladas, pisos de algarrobo y ventanas que encuadran el cerro como si fuera un cuadro colgado por la tarde. Adentro, la luz se mueve despacio; afuera, el viento seco ordena el día.</p>
+        <dl>
+          <div><dt>Patio privado</dt><dd>Muros de adobe que abrazan un patio con sombra propia, hamaca de lino y fogón de piedra.</dd></div>
+          <div><dt>Muros que respiran</dt><dd>Barro, paja y arena revocados a mano: 18 °C constantes sin aire acondicionado.</dd></div>
+          <div><dt>Silencio garantizado</dt><dd>Solo doce villas en 40 hectáreas de valle. Ninguna se ve desde otra.</dd></div>
+        </dl>
+      </div>
+      <div class="villas-imgs reveal" style="transition-delay:.1s">
+        <div class="big heat arch-top"><img src="https://media.base44.com/images/public/6a85f6ae05e4db6b545db60b/82ddcf00a_generated_d5fec738.png" alt="Patio privado de una villa de adobe con arco redondeado y sombras largas"></div>
+        <div class="small heat rounded-xl"><img src="https://media.base44.com/images/public/6a85f6ae05e4db6b545db60b/13e92084e_generated_0f2c7c45.png" alt="Detalle de un muro de adobe revocado a mano con una ventana en arco"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cielo" id="cielo">
+  <div class="glow"></div>
+  <div class="stars">
+    <span style="left:8%;top:18%;animation-duration:2.4s"></span>
+    <span style="left:22%;top:9%;animation-duration:3.1s"></span>
+    <span style="left:35%;top:26%;animation-duration:3.8s"></span>
+    <span style="left:48%;top:6%;animation-duration:4.5s"></span>
+    <span style="left:61%;top:20%;animation-duration:5.2s"></span>
+    <span style="left:74%;top:12%;animation-duration:2.4s"></span>
+    <span style="left:88%;top:30%;animation-duration:3.1s"></span>
+    <span style="left:14%;top:44%;animation-duration:3.8s"></span>
+    <span style="left:29%;top:62%;animation-duration:4.5s"></span>
+    <span style="left:42%;top:50%;animation-duration:5.2s"></span>
+    <span style="left:57%;top:70%;animation-duration:2.4s"></span>
+    <span style="left:70%;top:55%;animation-duration:3.1s"></span>
+    <span style="left:83%;top:66%;animation-duration:3.8s"></span>
+    <span style="left:95%;top:48%;animation-duration:4.5s"></span>
+  </div>
+  <div class="wrap">
+    <div class="cielo-g">
+      <div class="ph-col heat arch-top reveal"><img src="https://media.base44.com/images/public/6a85f6ae05e4db6b545db60b/2c31c6e27_generated_8219ee10.png" alt="Deck circular de adobe bajo la Vía Láctea en el desierto de altura"></div>
+      <div class="txt-col reveal" style="transition-delay:.1s">
+        <p class="label label-with-line" style="color:var(--gold);margin-bottom:20px">El cielo como techo</p>
+        <h2>Cielo de Altura</h2>
+        <p>Los valles de Cafayate ofrecen uno de los cielos más limpios del planeta: aire seco, altura, y casi nada de luz artificial en cientos de kilómetros. Cada villa tiene su propio deck de observación circular, con reposeras reclinables, mantas de lana de llama y un mapa celeste del hemisferio sur.</p>
+        <p>Nuestro guía de cielo acompaña las noches sin luna con telescopio y relatos de la cosmovisión calchaquí: la Yacana, el Ojo del Llama, la Chakana. Lo demás lo hace el silencio.</p>
+        <div class="cielo-features">
+          <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4L12 17l-6.3 4.4L8 14 2 9.4h7.6L12 2z"/></svg><span class="label">320 noches despejadas al año</span></span>
+          <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4L12 17l-6.3 4.4L8 14 2 9.4h7.6L12 2z"/></svg><span class="label">Deck privado por villa</span></span>
+          <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4L12 17l-6.3 4.4L8 14 2 9.4h7.6L12 2z"/></svg><span class="label">Telescopio y guía de cielo</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cabalgatas" id="cabalgatas">
+  <div class="cab-bg heat">
+    <img src="https://media.base44.com/images/public/6a85f6ae05e4db6b545db60b/179630cbf_generated_297b101c.png" alt="Caballos criollos ensillados en un cauce seco entre cerros rojos y cardones">
+    <div class="ov"></div>
+    <div class="wrap cab-c">
+      <div class="cab-txt reveal">
+        <p class="label label-with-line" style="color:var(--gold);margin-bottom:20px">A paso de criollo</p>
+        <h2 class="desert-shadow">Cabalgatas<br>por los Valles</h2>
+        <p>Salimos con la primera luz, cuando la arena todavía está fría y las sombras de los cardones miden diez metros. Los baqueanos de la finca conducen a paso tranquilo por cauces secos, quebradas de arenisca roja y viejas huellas de tropas hacia miradores donde el valle entero se abre de golpe.</p>
+        <p>Recorridos de dos horas o de jornada completa, con caballos criollos mansos y aptos para jinetes sin experiencia. Sujeto a disponibilidad y a las condiciones climáticas del valle.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="spa" id="spa">
+  <div class="wrap">
+    <div class="spa-g">
+      <div class="reveal">
+        <p class="label label-with-line" style="color:var(--olive);margin-bottom:20px">Rituales de la tierra</p>
+        <h2>Spa de Barro<br>y Sal</h2>
+        <p class="lead">Un spa excavado en el adobe, con hornacinas en arco, penumbra fresca y silencio de bóveda. Trabajamos con lo que da el valle: arcilla, sal, piedras de río y hierbas serranas, en manos de terapeutas de la zona.</p>
+        <ul class="spa-rituals">
+          <li><h3>Envoltura de barro rojo</h3><p>Arcilla de la quebrada, aplicada tibia y secada al sol del patio.</p></li>
+          <li><h3>Baño de sal andina</h3><p>Sal gruesa de las salinas del norte para exfoliar y descansar el cuerpo.</p></li>
+          <li><h3>Masaje de piedras del río</h3><p>Piedras cálidas del cauce, aceites de jojoba y hierbas del cerro.</p></li>
+        </ul>
+      </div>
+      <div class="ph arch-top heat reveal" style="transition-delay:.1s"><img src="https://media.base44.com/images/public/6a85f6ae05e4db6b545db60b/384a0c27b_generated_5a245713.png" alt="Sala de spa de adobe con cuencos de barro rojo y sal gruesa a la luz de velas"></div>
+    </div>
+  </div>
+</section>
+
+<section class="cocina shell" id="cocina">
+  <div class="wrap">
+    <div class="cocina-head reveal">
+      <p class="label label-with-line" style="color:var(--gold);margin-bottom:20px">La mesa del valle</p>
+      <h2>Cocina de Altura</h2>
+      <p>Cocinamos con lo que crece a 1.700 metros y con lo que la tierra seca permite: maíz, quinoa, papas andinas, cabrito y quesos de cabra. Sin artificios, a leña y en barro, con recetas que las familias del valle repiten desde generaciones.</p>
+    </div>
+    <div class="cocina-grid">
+      <article class="plato reveal">
+        <div class="ph arch-top heat"><img src="https://media.base44.com/images/public/6a85f6ae05e4db6b545db60b/1cc0271be_generated_1eacc4e2.png" alt="Humita en chala servida en un plato de cerámica artesanal"></div>
+        <h3>Maíz</h3>
+        <p>Humitas en chala, tamales y locro espeso. El maíz andino, molido en piedra, sostiene toda la carta.</p>
+      </article>
+      <article class="plato reveal" style="transition-delay:.1s">
+        <div class="ph arch-top heat"><img src="https://media.base44.com/images/public/6a85f6ae05e4db6b545db60b/a0f929ac8_generated_001d94ac.png" alt="Cabrito asado lentamente sobre tabla de madera con sal gruesa y hierbas"></div>
+        <h3>Cabrito</h3>
+        <p>Cabrito de la finca, asado siete horas al rescoldo, con hierbas del cerro y sal de las salinas.</p>
+      </article>
+      <article class="plato reveal" style="transition-delay:.2s">
+        <div class="ph arch-top heat"><img src="https://media.base44.com/images/public/6a85f6ae05e4db6b545db60b/e9c9a8ae7_generated_3acf9da6.png" alt="Quesos de cabra artesanales sobre losa de piedra con quinoa y maíz tostado"></div>
+        <h3>Quesos de cabra y quinoa</h3>
+        <p>Quesos frescos y estacionados de cabras vecinas, con quinoa real tostada y semillas del valle.</p>
+      </article>
+    </div>
+    <p class="cocina-foot reveal" style="transition-delay:.3s">Servicio de desayuno en el patio de cada villa, almuerzo liviano al mediodía y una única cena de siete pasos en el comedor de bóveda. Adaptamos cada menú a dietas vegetarianas, veganas y sin gluten con aviso previo.</p>
+  </div>
+</section>
+
+<section class="casino" id="casino">
+  <div class="wrap">
+    <div class="casino-frame reveal">
+      <div class="casino-g">
+        <div>
+          <p class="label" style="color:var(--gold);margin-bottom:20px">El Nicho del Sol</p>
+          <h2>Casino</h2>
+          <p>Un encuentro con el destino en el corazón del valle. Nuestro Casino ofrece una atmósfera de exclusividad y elegancia, con mesas de juego artesanales y un servicio impecable en un entorno físico inigualable.</p>
+          <p>Se trata de un casino presencial, ubicado dentro del complejo del resort: un salón de adobe con arcos iluminados en oro, butacas de cuero y alfombras tejidas a mano, a pocos pasos de las villas. La experiencia de juego es serena y cuidada —mesas atendidas por croupiers de la región y un sector de máquinas en penumbra cálida—, con salones reservados, guardarropa, servicio de café y una terraza para salir a mirar las estrellas entre una mano y otra.</p>
+          <div class="casino-acts">
+            <span class="casino-badge">+18 Juego Responsable</span>
+            <a href="#juego-responsable" class="casino-link">Leer nuestra política</a>
+          </div>
+          <p class="casino-note">Casino exclusivo para huéspedes y visitantes mayores de 18 años. Se reserva el derecho de admisión. El casino es únicamente presencial: no ofrecemos juego en línea ni apuestas a distancia.</p>
+        </div>
+        <div class="casino-imgs">
+          <div class="ph heat"><img src="https://media.base44.com/images/public/6a85f6ae05e4db6b545db60b/b4df003ec_generated_beb88517.png" alt="Salón del casino del resort con mesa de juego de madera lustrada y butacas de cuero"></div>
+          <div class="ph heat"><img src="https://media.base44.com/images/public/6a85f6ae05e4db6b545db60b/60c1fff53_generated_842e85b2.png" alt="Rincón del casino en un salón de adobe con máquinas de juego y luz cálida"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reservar" id="reservar">
+  <div class="wrap reservar-in">
+    <p class="label" style="color:var(--olive);margin-bottom:24px">Doce villas, un solo valle</p>
+    <h2>Reserve su villa</h2>
+    <p>Escríbanos con las fechas y la cantidad de huéspedes: nuestro equipo confirma disponibilidad y prepara cada detalle antes de su llegada al valle.</p>
+    <a href="mailto:reservas@altitudadobe.com.ar" class="btn-dark">Consultar disponibilidad</a>
+    <div class="reservar-contacts">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> Ruta 40, Cafayate, Salta</span>
+      <a href="tel:+543868000000"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +54 3868 000 000</a>
+      <a href="mailto:reservas@altitudadobe.com.ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg> reservas@altitudadobe.com.ar</a>
+    </div>
+  </div>
+</section>
+
+<section class="politicas" id="politicas">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="label" style="color:var(--olive);margin-bottom:20px">Información legal</p>
+      <h2>Políticas</h2>
+    </div>
+    <div class="pol-grid">
+      <article class="pol-article reveal" id="juego-responsable">
+        <h3><span class="n">1.</span>Juego Responsable</h3>
+        <div class="body">
+          <p>Altitud Adobe promueve el entretenimiento saludable. El juego es una actividad de ocio y no una forma de generar ingresos. Recomendamos: establecer límites de tiempo y dinero antes de comenzar; no jugar para recuperar pérdidas; y evitar el juego en momentos de estrés. Si siente que el juego ha dejado de ser divertido, busque ayuda profesional. +18. El juego compulsivo es perjudicial para la salud.</p>
+          <p>El acceso al Casino del resort está permitido únicamente a personas mayores de 18 años, con acreditación de identidad. Nuestro personal está capacitado para orientar a quien lo solicite, facilitar la autoexclusión voluntaria del salón y brindar información sobre los organismos y líneas de asistencia disponibles en la provincia de Salta. Se reserva el derecho de admisión y permanencia.</p>
+        </div>
+      </article>
+      <article class="pol-article reveal" style="transition-delay:.08s" id="accesibilidad">
+        <h3><span class="n">2.</span>Accesibilidad</h3>
+        <div class="body">
+          <p>Nos comprometemos a que nuestra plataforma digital sea accesible para todos los usuarios, independientemente de sus capacidades. Hemos diseñado este sitio siguiendo las pautas WCAG 2.2 Nivel AA, asegurando contrastes adecuados, navegación mediante teclado y compatibilidad con lectores de pantalla para garantizar una experiencia equitativa en la reserva de nuestras villas y servicios.</p>
+          <p>En nuestras instalaciones físicas contamos con villas de acceso sin escalones, circulaciones amplias y baños adaptados. Si necesita asistencia particular durante su estancia, puede indicarlo al momento de la consulta de reserva y nuestro equipo coordinará las adecuaciones necesarias. Recibimos con atención cualquier observación sobre barreras de accesibilidad detectadas en este sitio o en el resort.</p>
+        </div>
+      </article>
+      <article class="pol-article reveal" style="transition-delay:.16s" id="privacidad">
+        <h3><span class="n">3.</span>Política de Privacidad</h3>
+        <div class="body">
+          <p>En cumplimiento con la Ley de Protección de Datos Personales, informamos que los datos recolectados (nombre, contacto, preferencias de reserva) se utilizan exclusivamente para gestionar su estancia y mejorar nuestros servicios. No compartimos información con terceros sin consentimiento explícito, salvo requerimiento legal. Sus datos están protegidos bajo protocolos de cifrado de alta seguridad.</p>
+          <p>El titular de los datos puede ejercer en cualquier momento sus derechos de acceso, rectificación, actualización y supresión, dirigiendo su solicitud a la administración del resort. Los datos se conservan únicamente por el plazo necesario para cumplir con las finalidades informadas y con las obligaciones contables y legales aplicables.</p>
+        </div>
+      </article>
+      <article class="pol-article reveal" style="transition-delay:.24s" id="cookies">
+        <h3><span class="n">4.</span>Política de Cookies</h3>
+        <div class="body">
+          <p>Este sitio utiliza cookies técnicas necesarias para el funcionamiento del sistema de reservas y cookies analíticas para entender cómo interactúa con nuestra propuesta. Al navegar por el sitio, usted acepta el uso de estas tecnologías para optimizar su experiencia de usuario. Puede configurar sus preferencias desde los ajustes de su navegador en cualquier momento.</p>
+          <p>Las cookies técnicas resultan imprescindibles para mantener la sesión y la seguridad de la navegación; su desactivación puede afectar el correcto funcionamiento de algunas secciones. Las cookies analíticas se emplean de forma agregada y no permiten identificar individualmente a los visitantes.</p>
+        </div>
+      </article>
+      <article class="pol-article reveal" style="transition-delay:.32s" id="terminos">
+        <h3><span class="n">5.</span>Términos y Condiciones</h3>
+        <div class="body">
+          <p>Al reservar en Altitud Adobe, el usuario acepta las políticas de cancelación (48 hs de antelación), las normas de convivencia del resort y la prohibición de ingreso a menores de 18 años al área del Casino. La empresa se reserva el derecho de admisión. Todas las experiencias (cabalgatas, spa, gastronomía) están sujetas a disponibilidad y condiciones climáticas extremas propias del valle.</p>
+          <p>Las tarifas, la capacidad de cada villa y las condiciones de estancia se informan al momento de confirmar la reserva y pueden variar según la temporada. El resort no se responsabiliza por interrupciones de servicios originadas en fenómenos climáticos, cortes de suministro u otros hechos de fuerza mayor ajenos a su control, procurando en todos los casos ofrecer alternativas equivalentes al huésped.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <p class="f-brand">Altitud Adobe</p>
+        <p>Villas de adobe en los Valles Calchaquíes. Ruta 40, Cafayate, Salta, Argentina.</p>
+        <a href="#reservar" class="f-cta">Reserve su villa</a>
+        <p class="f-plus">+18 Juego Responsable</p>
+      </div>
+      <div class="f-col">
+        <h4>Experiencias</h4>
+        <ul>
+          <li><a href="#villas">Villas con Patio Privado</a></li>
+          <li><a href="#cielo">Cielo de Altura</a></li>
+          <li><a href="#cabalgatas">Cabalgatas por los Valles</a></li>
+          <li><a href="#spa">Spa de Barro y Sal</a></li>
+          <li><a href="#cocina">Cocina de Altura</a></li>
+          <li><a href="#casino">Casino</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Políticas</h4>
+        <ul>
+          <li><a href="#juego-responsable">Juego Responsable</a></li>
+          <li><a href="#accesibilidad">Accesibilidad</a></li>
+          <li><a href="#privacidad">Política de Privacidad</a></li>
+          <li><a href="#cookies">Política de Cookies</a></li>
+          <li><a href="#terminos">Términos y Condiciones</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <p>© 2026 Altitud Adobe. Todos los derechos reservados.</p>
+      <p>El juego compulsivo es perjudicial para la salud. Prohibido el ingreso de menores de 18 años al Casino.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#reservar" class="floating">
+  <span class="label">Reserve su villa</span>
+  <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></span>
+</a>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'-80px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
